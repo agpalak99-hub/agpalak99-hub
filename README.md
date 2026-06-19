@@ -8,7 +8,7 @@ I am a data-driven researcher with experience analyzing complex, high-dimensiona
 
 ---
 
-## 🔬 Master's Thesis
+## 🔬 Master's Thesis: https://doi.org/10.25417/uic.27152379
 
 ### *Exploring Microbial Mediation Effect in Acute Pancreatitis: A Path to Understanding Disease Mechanism*
 
