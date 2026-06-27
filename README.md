@@ -1,4 +1,4 @@
-# Hi, I'm Palak Agrawal 
+Palak Agrawal 
 
 🎓 **M.S. in Bioinformatics** | **University of Illinois Chicago**
 💻 **Python • R • SQL • Statistics • Machine Learning**
